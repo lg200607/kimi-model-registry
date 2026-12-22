@@ -116,57 +116,6 @@
           "cache_read": 0.003
         }
       },
-      "deepseek-v4-pro": {
-        "id": "deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro",
-        "family": "deepseek-pro",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-08-13",
-        "last_updated": "2026-08-22",
-        "open_weights": true,
-        "support_efforts": [
-          "low",
-          "high",
-          "max"
-        ],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limit": {
-          "context": 1000000,
-          "output": 384000
-        },
-        "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
-        }
-      },
       "gpt-6.3-astra": {
         "id": "gpt-6.3-astra",
         "name": "GPT-6.3 Astra",
