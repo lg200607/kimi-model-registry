@@ -1,6 +1,6 @@
 # Kimi Code 模型注册表
 
-[api.json](./api.json) 收录 TeamoRouter 的 16 个对话模型。清单沿用 [models.dev](https://models.dev/api.json) 的供应商和模型结构，并为 Kimi Code 添加协议类型 `type` 和思考档位 `support_efforts`。清单由人工维护。
+[api.json](./api.json) 收录 TeamoRouter 的 7 个对话模型。清单沿用 [models.dev](https://models.dev/api.json) 的供应商和模型结构，并为 Kimi Code 添加协议类型 `type` 和思考档位 `support_efforts`。清单由人工维护。
 
 ## 导入前先看密钥设置
 
@@ -29,17 +29,13 @@ python -m http.server 8765 --bind 127.0.0.1
 
 | 系列 | TeamoRouter 模型 ID |
 | --- | --- |
-| DeepSeek | `deepseek-flash-1214`、`deepseek-flash-1017`、`deepseek-v4-pro`、`deepseek-v4-flash` |
-| Kimi | `kimi-k3.1-pro` |
-| GLM | `glm-5.3` |
-| Qwen | `qwen3.8-max` |
+| DeepSeek | `deepseek-flash-1214`、`deepseek-v4-pro` |
 | GPT | `gpt-6.3-astra`、`gpt-6.1-sol`、`gpt-6-astra` |
 | Gemini | `gemini-4-neon`、`gemini-helium` |
-| Claude | `claude-sonnet-5-6`、`claude-opus-5-6`、`claude-sonnet-5-5`、`claude-opus-5-5` |
 
 ## 数据与限制
 
 - 模型 ID、上下文和标价参考 [TeamoRouter 目录](https://teamorouter.ai/models)。`cost` 使用美元每百万 token 的参考标价，未计入渠道折扣、峰谷时段和长上下文阶梯费用。实际费用以供应商账单为准。
 - 能力和输出上限参考 models.dev，优先采用供应商公开的限制。供应商未公布输出上限时使用对应模型的参考值，且不超过上下文窗口。清单可导入不代表账号已开通所有模型或支持全部档位。
-- 统一使用 [OpenAI Chat Completions](https://teamorouter.ai/docs/chat-completions)。Claude 在此协议下未启用思考档位。需要 Claude 原生思考或提示缓存时，按[供应商文档](https://teamorouter.ai/docs/api-integration)单独配置 Anthropic 协议。
+- 统一使用 [OpenAI Chat Completions](https://teamorouter.ai/docs/chat-completions)。
 - 更新时保持模型键与 `id` 一致。公开文件中只保存元数据，不提交密钥、令牌或带鉴权参数的链接。
