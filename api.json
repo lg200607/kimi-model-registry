@@ -1,14 +1,14 @@
 {
   "teamorouter": {
     "id": "teamorouter",
-    "name": "TeamoRouter",
+    "name": "TeamoRouter · DeepSeek",
     "type": "openai",
     "env": [
       "TEAMOROUTER_API_KEY"
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.teamorouter.ai/v1",
-    "doc": "https://teamorouter.ai/docs/api-integration",
+    "doc": "https://teamorouter.ai/docs/install-deepseek-harness",
     "models": {
       "deepseek-flash-1214": {
         "id": "deepseek-flash-1214",
@@ -115,7 +115,20 @@
           "output": 0.6,
           "cache_read": 0.003
         }
-      },
+      }
+    }
+  },
+  "teamorouter-gpt": {
+    "id": "teamorouter-gpt",
+    "name": "TeamoRouter · GPT",
+    "type": "openai_responses",
+    "env": [
+      "TEAMOROUTER_API_KEY"
+    ],
+    "npm": "@ai-sdk/openai",
+    "api": "https://api.teamorouter.ai/v1",
+    "doc": "https://teamorouter.ai/docs/responses",
+    "models": {
       "gpt-6.3-astra": {
         "id": "gpt-6.3-astra",
         "name": "GPT-6.3 Astra",
@@ -223,7 +236,20 @@
           "cache_read": 0.1,
           "cache_write": 2.5
         }
-      },
+      }
+    }
+  },
+  "teamorouter-gemini": {
+    "id": "teamorouter-gemini",
+    "name": "TeamoRouter · Gemini",
+    "type": "google-genai",
+    "env": [
+      "TEAMOROUTER_API_KEY"
+    ],
+    "npm": "@ai-sdk/google",
+    "api": "https://api.teamorouter.ai",
+    "doc": "https://teamorouter.ai/docs/gemini-generate",
+    "models": {
       "gemini-4-neon": {
         "id": "gemini-4-neon",
         "name": "Gemini 4 Neon",
