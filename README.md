@@ -30,8 +30,8 @@ python -m http.server 8765 --bind 127.0.0.1
 | 系列 | TeamoRouter 模型 ID |
 | --- | --- |
 | DeepSeek | `deepseek-flash-1214`、`deepseek-v4-pro` |
-| GPT | `gpt-6.3-astra`、`gpt-6.1-sol`、`gpt-6-astra` |
-| Gemini | `gemini-4-neon`、`gemini-helium` |
+| GPT | `gpt-6.3-astra`、`gpt-6.2-sol` |
+| Gemini | `gemini-4-neon`、`gemini-helium`、`gemini-4-carbon` |
 
 ## 数据与限制
 
