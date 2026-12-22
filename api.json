@@ -165,7 +165,8 @@
           "input": [
             "text",
             "image",
-            "pdf"
+            "pdf",
+            "audio"
           ],
           "output": [
             "text"
